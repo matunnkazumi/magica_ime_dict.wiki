@@ -3,7 +3,7 @@
 
 ## 参考資料
 ### IME
-[reference/IME.md]
+[IME](../IME.md)
 
 ### Ruby
 
