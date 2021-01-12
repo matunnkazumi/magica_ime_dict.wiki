@@ -3,6 +3,7 @@
 
 ## 参考資料
 ### IME
+[reference/IME.md]
 
 ### Ruby
 
