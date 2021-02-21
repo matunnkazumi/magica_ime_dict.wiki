@@ -1,11 +1,11 @@
 ## 編集方法
 
 ### 推奨エディタ
-(Visual Studio Code)[https://code.visualstudio.com/]と以下の拡張機能
-- (EditorConfig for VS Code)[https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig]
-- (YAML)[https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml]
+[Visual Studio Code](https://code.visualstudio.com/)と以下の拡張機能
+- [EditorConfig for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
+- [YAML](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml)
 
-Visual Studio Code以外のエディタの場合は、最低限 (EditorConfig)[https://editorconfig.org/] に対応したものをご利用ください。
+Visual Studio Code以外のエディタの場合は、最低限 [EditorConfig](https://editorconfig.org/) に対応したものをご利用ください。
 
 ### Rubyの準備
 [RVM](https://rvm.io/), [rbenv](https://github.com/rbenv/rbenv), [asdv-vm](https://asdf-vm.com/) などのRubyのバージョン切り替えが可能なツールをインストールしてください
