@@ -39,3 +39,7 @@
 ### VJE
 - [ウィキペディア: VJE](https://ja.wikipedia.org/wiki/VJE)
 - [JUST SYSTEMS サポートFAQ: 	VJEシリーズの品詞対応表](https://support.justsystems.com/faq/1032/app/servlet/qadoc?QID=020089)
+
+### azooKey
+- [azooKey](https://azookey.netlify.app/)
+- [ensan-hcl/azooKey: ユーザ辞書インポート・エクスポートの実装](https://github.com/ensan-hcl/azooKey/issues/445)
